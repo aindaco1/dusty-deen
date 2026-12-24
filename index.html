@@ -13,19 +13,19 @@
 <meta property="og:url" content="https://aindaco1.github.io/dusty-deen/">
 <meta property="og:title" content="Dusty Deen · Artist, filmmaker &amp; experimental animator">
 <meta property="og:description" content="Selected animation, films, sketchbooks and installations by Albuquerque artist Dusty Deen.">
-<meta property="og:image" content="https://aindaco1.github.io/dusty-deen/assets/share-2fd762e4e165836a.jpg">
+<meta property="og:image" content="https://aindaco1.github.io/dusty-deen/assets/share-fdf130155bbb54c4.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="Dusty Deen — A torn-paper collage of five frames from Dusty’s animations">
+<meta property="og:image:alt" content="Dusty Deen — Blue and violet lettering beside a torn-paper collage of five frames from Dusty’s animations">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Dusty Deen · Artist, filmmaker &amp; experimental animator">
 <meta name="twitter:description" content="Selected animation, films, sketchbooks and installations by Albuquerque artist Dusty Deen.">
-<meta name="twitter:image" content="https://aindaco1.github.io/dusty-deen/assets/share-2fd762e4e165836a.jpg">
-<meta name="twitter:image:alt" content="Dusty Deen — A torn-paper collage of five frames from Dusty’s animations">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://www.dustydeen.com/#creator","name":"Dusty Deen","url":"https://www.dustydeen.com/","sameAs":["https://www.instagram.com/dustydeen/","https://www.linkedin.com/in/dustydeen/","https://vimeo.com/dustydeen"]},{"@type":"WebSite","@id":"https://www.dustydeen.com/#site","name":"Dusty Deen","url":"https://www.dustydeen.com/","publisher":{"@id":"https://www.dustydeen.com/#creator"}},{"@type":"WebPage","@id":"https://www.dustydeen.com/#page","url":"https://www.dustydeen.com/","name":"Dusty Deen","inLanguage":"en","description":"Selected animation, films, sketchbooks and installations by Albuquerque artist Dusty Deen.","isPartOf":{"@id":"https://www.dustydeen.com/#site"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://www.dustydeen.com/assets/share-2fd762e4e165836a.jpg","width":1200,"height":630,"caption":"Dusty Deen — A torn-paper collage of five frames from Dusty’s animations"},"about":{"@id":"https://www.dustydeen.com/#creator"},"video":[{"@id":"https://www.dustydeen.com/#video-1"}]},{"@type":"VideoObject","name":"DEEN DEMO 2023","description":"Selected animation, films, sketchbooks and installations by Albuquerque artist Dusty Deen.","uploadDate":"2023-04-14","embedUrl":"https://player.vimeo.com/video/817793925?h=e6b90a49b9","thumbnailUrl":"https://www.dustydeen.com/assets/vm-817793925.webp","url":"https://www.dustydeen.com/","duration":"PT37S","@id":"https://www.dustydeen.com/#video-1"}]}</script>
+<meta name="twitter:image" content="https://aindaco1.github.io/dusty-deen/assets/share-fdf130155bbb54c4.jpg">
+<meta name="twitter:image:alt" content="Dusty Deen — Blue and violet lettering beside a torn-paper collage of five frames from Dusty’s animations">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://www.dustydeen.com/#creator","name":"Dusty Deen","url":"https://www.dustydeen.com/","sameAs":["https://www.instagram.com/dustydeen/","https://www.linkedin.com/in/dustydeen/","https://vimeo.com/dustydeen"]},{"@type":"WebSite","@id":"https://www.dustydeen.com/#site","name":"Dusty Deen","url":"https://www.dustydeen.com/","publisher":{"@id":"https://www.dustydeen.com/#creator"}},{"@type":"WebPage","@id":"https://www.dustydeen.com/#page","url":"https://www.dustydeen.com/","name":"Dusty Deen","inLanguage":"en","description":"Selected animation, films, sketchbooks and installations by Albuquerque artist Dusty Deen.","isPartOf":{"@id":"https://www.dustydeen.com/#site"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://www.dustydeen.com/assets/share-fdf130155bbb54c4.jpg","width":1200,"height":630,"caption":"Dusty Deen — Blue and violet lettering beside a torn-paper collage of five frames from Dusty’s animations"},"about":{"@id":"https://www.dustydeen.com/#creator"},"video":[{"@id":"https://www.dustydeen.com/#video-1"}]},{"@type":"VideoObject","name":"DEEN DEMO 2023","description":"Selected animation, films, sketchbooks and installations by Albuquerque artist Dusty Deen.","uploadDate":"2023-04-14","embedUrl":"https://player.vimeo.com/video/817793925?h=e6b90a49b9","thumbnailUrl":"https://www.dustydeen.com/assets/vm-817793925.webp","url":"https://www.dustydeen.com/","duration":"PT37S","@id":"https://www.dustydeen.com/#video-1"}]}</script>
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="/dusty-deen/assets/favicon.svg">
+<link rel="icon" href="/dusty-deen/assets/favicon.svg?paint">
 <link rel="preload" as="image" href="/dusty-deen/assets/paint.webp" fetchpriority="high">
 <link rel="preload" href="/dusty-deen/assets/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/dusty-deen/assets/site.css">
@@ -207,13 +207,15 @@
 <img loading="lazy" src="/dusty-deen/assets/portrait0.webp" alt="Dusty’s illustrated self-portrait" width="100" height="100"></picture></div>
 
 <div class="split"><span>© Dusty Deen</span>
-<label class="appearance">Appearance
-<select data-appearance-select>
+<div class="appearance">
+<select data-appearance-select aria-label="Appearance" hidden>
 <option value="system">System</option>
 <option value="light">Light</option>
 <option value="dark">Dark</option>
 </select>
-</label>
+<button type="button" class="reset" hidden>Use system</button>
+<button type="button" aria-label="Dark mode" aria-pressed="false"></button>
+</div>
 <div class="links">
 
 <a href="https://www.instagram.com/dustydeen/" aria-label="Instagram" title="Instagram">

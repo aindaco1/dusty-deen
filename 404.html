@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Page not found — Dusty Deen</title><meta name="robots" content="noindex">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="/dusty-deen/assets/favicon.svg">
+<link rel="icon" href="/dusty-deen/assets/favicon.svg?paint">
 <link rel="preload" href="/dusty-deen/assets/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/dusty-deen/assets/site.css">
 
@@ -50,13 +50,15 @@
 <img loading="lazy" src="/dusty-deen/assets/portrait0.webp" alt="Dusty’s illustrated self-portrait" width="100" height="100"></picture></div>
 
 <div class="split"><span>© Dusty Deen</span>
-<label class="appearance">Appearance
-<select data-appearance-select>
+<div class="appearance">
+<select data-appearance-select aria-label="Appearance" hidden>
 <option value="system">System</option>
 <option value="light">Light</option>
 <option value="dark">Dark</option>
 </select>
-</label>
+<button type="button" class="reset" hidden>Use system</button>
+<button type="button" aria-label="Dark mode" aria-pressed="false"></button>
+</div>
 <div class="links">
 
 <a href="https://www.instagram.com/dustydeen/" aria-label="Instagram" title="Instagram">
