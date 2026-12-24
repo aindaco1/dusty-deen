@@ -13,19 +13,19 @@
 <meta property="og:url" content="https://aindaco1.github.io/dusty-deen/cart/">
 <meta property="og:title" content="Cart — Dusty Deen">
 <meta property="og:description" content="Find Dusty Deen’s work and booking information.">
-<meta property="og:image" content="https://aindaco1.github.io/dusty-deen/assets/share-2fd762e4e165836a.jpg">
+<meta property="og:image" content="https://aindaco1.github.io/dusty-deen/assets/share-fdf130155bbb54c4.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="Dusty Deen — A torn-paper collage of five frames from Dusty’s animations">
+<meta property="og:image:alt" content="Dusty Deen — Blue and violet lettering beside a torn-paper collage of five frames from Dusty’s animations">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Cart — Dusty Deen">
 <meta name="twitter:description" content="Find Dusty Deen’s work and booking information.">
-<meta name="twitter:image" content="https://aindaco1.github.io/dusty-deen/assets/share-2fd762e4e165836a.jpg">
-<meta name="twitter:image:alt" content="Dusty Deen — A torn-paper collage of five frames from Dusty’s animations">
+<meta name="twitter:image" content="https://aindaco1.github.io/dusty-deen/assets/share-fdf130155bbb54c4.jpg">
+<meta name="twitter:image:alt" content="Dusty Deen — Blue and violet lettering beside a torn-paper collage of five frames from Dusty’s animations">
 
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="/dusty-deen/assets/favicon.svg">
+<link rel="icon" href="/dusty-deen/assets/favicon.svg?paint">
 <link rel="preload" href="/dusty-deen/assets/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/dusty-deen/assets/site.css">
 
@@ -62,13 +62,15 @@
 <img loading="lazy" src="/dusty-deen/assets/portrait0.webp" alt="Dusty’s illustrated self-portrait" width="100" height="100"></picture></div>
 
 <div class="split"><span>© Dusty Deen</span>
-<label class="appearance">Appearance
-<select data-appearance-select>
+<div class="appearance">
+<select data-appearance-select aria-label="Appearance" hidden>
 <option value="system">System</option>
 <option value="light">Light</option>
 <option value="dark">Dark</option>
 </select>
-</label>
+<button type="button" class="reset" hidden>Use system</button>
+<button type="button" aria-label="Dark mode" aria-pressed="false"></button>
+</div>
 <div class="links">
 
 <a href="https://www.instagram.com/dustydeen/" aria-label="Instagram" title="Instagram">

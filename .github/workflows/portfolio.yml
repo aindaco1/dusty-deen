@@ -29,9 +29,9 @@ jobs:
           for (const file of files) {
             if (file.endsWith('.html')) {
               const html = readFileSync(file, 'utf8');
-              for (const [, path] of html.matchAll(/["\s]\/dusty-deen\/([\w./-]*)/g)) check(file, path);
+              for (const [, path] of html.matchAll(/["\s](?:https:\/\/aindaco1\.github\.io)?\/dusty-deen\/([\w./-]*)/g)) check(file, path);
               if (html.includes('http-equiv="refresh"')) continue;
-              for (const marker of ['<h1', 'data-appearance-dark', 'data-appearance-key', 'data-appearance-select']) {
+              for (const marker of ['<h1', 'data-appearance-dark', 'data-appearance-key', 'data-appearance-select', 'aria-label="Dark mode"']) {
                 assert(html.includes(marker), file + ' is missing ' + marker);
               }
             } else if (file.endsWith('.css')) {
