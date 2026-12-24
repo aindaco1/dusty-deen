@@ -24,12 +24,14 @@
 <meta name="twitter:image" content="https://aindaco1.github.io/dusty-deen/assets/share-12dbbff90d120da6.jpg">
 <meta name="twitter:image:alt" content="Bookings — Dusty Deen’s illustrated self-portrait">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://www.dustydeen.com/#creator","name":"Dusty Deen","url":"https://www.dustydeen.com/","sameAs":["https://www.instagram.com/dustydeen/","https://www.linkedin.com/in/dustydeen/","https://vimeo.com/dustydeen"]},{"@type":"WebSite","@id":"https://www.dustydeen.com/#site","name":"Dusty Deen","url":"https://www.dustydeen.com/","publisher":{"@id":"https://www.dustydeen.com/#creator"}},{"@type":"ContactPage","@id":"https://www.dustydeen.com/contact#page","url":"https://www.dustydeen.com/contact","name":"Bookings","inLanguage":"en","description":"Book Dusty Deen for commissions, music videos and installations through RW Media.","isPartOf":{"@id":"https://www.dustydeen.com/#site"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://www.dustydeen.com/assets/portrait0.webp"},"about":{"@id":"https://www.dustydeen.com/#creator"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dusty Deen","item":"https://www.dustydeen.com/"},{"@type":"ListItem","position":2,"name":"Bookings","item":"https://www.dustydeen.com/contact"}]}}]}</script>
-<meta name="theme-color" content="#f4f1e6">
+<meta name="color-scheme" content="light dark">
 <link rel="icon" href="/dusty-deen/assets/favicon.svg">
 <link rel="preload" href="/dusty-deen/assets/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/dusty-deen/assets/site.css">
 
 
+<link rel="stylesheet" href="/dusty-deen/assets/dark.css" data-appearance-dark media="(prefers-color-scheme: dark)">
+<script src="/dusty-deen/assets/appearance.js" data-appearance-key="dusty-deen.appearance"></script>
 <script defer src="/dusty-deen/assets/share-bar-browser.js"></script>
 <script defer src="/dusty-deen/assets/base.js"></script>
 
@@ -40,8 +42,8 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap mast split">
 <a class="signature" href="/dusty-deen/" aria-label="Dusty Deen home"><picture>
-<source media="(prefers-reduced-motion: no-preference) and (scripting: enabled)" srcset="/dusty-deen/assets/dd-motion.webp">
-<img src="/dusty-deen/assets/dd.webp" width="154" height="39" alt="Dusty Deen, animator">
+<source media="(prefers-reduced-motion: no-preference) and (scripting: enabled)" srcset="/dusty-deen/assets/signature-motion.webp">
+<img src="/dusty-deen/assets/signature.webp" width="324" height="108" alt="Dusty Deen, animator">
 </picture></a>
 <nav aria-label="Main">
 <a href="/dusty-deen/work/">Work</a>
@@ -68,7 +70,15 @@
 </main>
 <footer class="compact"><div class="wrap">
 
-<div class="split"><span>© Dusty Deen</span><div class="links">
+<div class="split"><span>© Dusty Deen</span>
+<label class="appearance">Appearance
+<select data-appearance-select>
+<option value="system">System</option>
+<option value="light">Light</option>
+<option value="dark">Dark</option>
+</select>
+</label>
+<div class="links">
 
 <a href="https://www.instagram.com/dustydeen/" aria-label="Instagram" title="Instagram">
 

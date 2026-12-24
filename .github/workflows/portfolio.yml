@@ -1,0 +1,42 @@
+name: Portfolio
+
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check the Pages export
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check scripts, local links and artwork
+        run: |
+          for script in assets/*.js; do node --check "$script"; done
+          node <<'JS'
+          const assert = require('node:assert/strict');
+          const { readFileSync, statSync } = require('node:fs');
+          const { execFileSync } = require('node:child_process');
+          const files = new Set(execFileSync('git', ['ls-files', '-z'], { encoding: 'utf8' }).split('\0'));
+          function check(from, path) {
+            const file = !path || path.endsWith('/') ? path + 'index.html' : path;
+            assert(files.has(file) && statSync(file).size, from + ' references missing or empty ' + file);
+          }
+          for (const file of files) {
+            if (file.endsWith('.html')) {
+              const html = readFileSync(file, 'utf8');
+              for (const [, path] of html.matchAll(/["\s]\/dusty-deen\/([\w./-]*)/g)) check(file, path);
+              if (html.includes('http-equiv="refresh"')) continue;
+              for (const marker of ['<h1', 'data-appearance-dark', 'data-appearance-key', 'data-appearance-select']) {
+                assert(html.includes(marker), file + ' is missing ' + marker);
+              }
+            } else if (file.endsWith('.css')) {
+              const css = readFileSync(file, 'utf8');
+              for (const [, path] of css.matchAll(/url\(["']?([\w./-]+)["']?\)/g)) check(file, 'assets/' + path);
+            }
+          }
+          JS
